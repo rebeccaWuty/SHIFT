@@ -1,5 +1,4 @@
 numpy
 scipy
 matplotlib
-jupyter
-nibabel
+notebook
